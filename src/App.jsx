@@ -17,9 +17,10 @@ function App() {
   return (
     <>
       <Header />
-      <ConfigureCounter onSet={handleSetCount}/>
+      <ConfigureCounter onSet={handleSetCount} />
       <main>
-        <Counter initialCount={chosenCount} />
+        <Counter key={chosenCount} initialCount={chosenCount} />
+        <Counter initialCount={0} />
       </main>
     </>
   );
